@@ -3,6 +3,6 @@
   "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.14/RGMotion_Setup.exe",
   "sha256": "024220fc642b43b03859fbd724f9dddf02aae39eaf32a4e673032cd281c88bf5",
   "size": 63079906,
-  "notes": "El dock ya no deja iconos repetidos al cambiar la resoluciÃ³n de la pantalla.\nSi RG Motion se cierra o el PC se suspende mientras guarda un clip, lo grabado queda guardado o te avisa al volver.\nAbrir RG Motion cuando ya estÃ¡ abierto trae Ajustes al momento, sin la pantalla de carga (la carga sale solo al encenderlo).",
-  "sig": "GkeGymHvj9uvc4SFwXQv1mVduHqqs7d+cFXU0Z3W2gTyjmdZqexhx6VyByAA4Ppa/Bta5F2G1/gfIqOVHIa2AQ=="
+  "notes": "El dock ya no deja iconos repetidos al cambiar la resolución de la pantalla.\nSi RG Motion se cierra o el PC se suspende mientras guarda un clip, lo grabado queda guardado o te avisa al volver.\nAbrir RG Motion cuando ya está abierto trae Ajustes al momento, sin la pantalla de carga (la carga sale solo al encenderlo).",
+  "sig": "nRRp7WFw4C90mZmJN4aaKCfQIE/mSWNjKjggUieyYoWRJE30QDf9DwXFjXt1OyhIWveSxT0gJeRU/iVucBikAg=="
 }
