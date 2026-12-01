@@ -1,8 +1,8 @@
 {
-  "version": "1.3",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgblender-v1.3/RGBlender_Setup.exe",
-  "sha256": "91759c3e791eb694779d072ba37178473e6d165dadae9b33da44de343982cdc8",
-  "sig": "rTGGGlp7DGA1BcpbWcAwMeBxZy2MP/tQpFr/szAHG8BIVZUzdtRwzTKBt01tItK9+SMUWg0x+VtLuJtslmdSBg==",
-  "sig2": "Two/3e4ESguSSEYbu/0Mv+cEV5Lm9/9tNfNwAuCF6VB44o8fFHEKGn2VQonkXYk/xMqP9Rv/zuNrMAQPQjtJCA==",
-  "notes": "Limpieza: Actualizar Addons ya no depende del disco E: (busca en tu carpeta de usuario); fuera el respaldo viejo de Sollumz 2.8.3 y codigo sin uso. Sin cambios en lo que hacen los addons."
+  "version": "1.4",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgblender-v1.4/RGBlender_Setup.exe",
+  "sha256": "496c12055cf6aeaedc4f62ecef3a0eee4b4e080be7fa665c784307ef4204a235",
+  "sig": "1ASsNhxjuw+rImfejQVGqL88vmpVCOUG9NVv5lXsnTH0UtIGcojUxILrmRFGxGHZMlNo8+YHubf9XzI3XDPODg==",
+  "sig2": "lQHwck6RGbaQ/mCqWepa743TThwvv5/QpZxkRMa58Csg1wPLA6qF6cs4Ypo9mfrllZRDRbW7CEDFAj5IrO4IAg==",
+  "notes": "Archivos rotos: FV Sollumz avisa claro si un .ydr esta roto o cortado (antes salia el error de Python) y ya no mete en el .ytd un .dds cortado; Letreros avisa si eliges una imagen rota y no la deja en el .blend; el atlas de UV Scroll ya no falla con una imagen rota."
 }
