@@ -1,8 +1,8 @@
 {
-  "version": "1.0.13",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.13/RGMotion_Setup.exe",
-  "sha256": "4c55566cc08daddc2a3ad50ceb9771daf625e00560562f9c1b12f443869e45b9",
-  "size": 63066647,
-  "notes": "Al guardar un clip jugando vuelve a salir el cuadro pequeño con la foto del clip, también con la barra de arriba a la vista (en la 1.0.12 salía solo el texto).",
-  "sig": "wG2P+Uq1U0hi+tgy+vHFQ6L6N79L7Cgau9SW70lPcJrL8j5zOI7iMXRwbN5WU4CUrU0nefmjmVkPun5H2W5SCg=="
+  "version": "1.0.14",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.14/RGMotion_Setup.exe",
+  "sha256": "024220fc642b43b03859fbd724f9dddf02aae39eaf32a4e673032cd281c88bf5",
+  "size": 63079906,
+  "notes": "El dock ya no deja iconos repetidos al cambiar la resoluciÃ³n de la pantalla.\nSi RG Motion se cierra o el PC se suspende mientras guarda un clip, lo grabado queda guardado o te avisa al volver.\nAbrir RG Motion cuando ya estÃ¡ abierto trae Ajustes al momento, sin la pantalla de carga (la carga sale solo al encenderlo).",
+  "sig": "GkeGymHvj9uvc4SFwXQv1mVduHqqs7d+cFXU0Z3W2gTyjmdZqexhx6VyByAA4Ppa/Bta5F2G1/gfIqOVHIa2AQ=="
 }
