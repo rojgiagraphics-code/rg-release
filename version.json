@@ -1,7 +1,7 @@
 {
-  "version": "10.8",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/v10.8/RGOptimizer_Setup.exe",
-  "sha256": "428ca05bd60c791599432e4e9c3b4c8a214d34a08958d00e00b2649b1d278f6d",
-  "sig": "RJhuBVqulw05WhAB7uIAnHVeA0nl38JdLjeEYE/xj1+PHo3yhX7buWD1IZyJC2BzGBEyBB6Krq8FcVt0yoSTAg==",
-  "notes": "Lo que RG dice que arregló, ahora lo comprueba: Diagnóstico, plan de energía, hibernación y limpieza. RG Accel y el desinstalador esperan su turno, y «Revertir todo» deja el mouse como estaba"
+  "version": "10.9",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/v10.9/RGOptimizer_Setup.exe",
+  "sha256": "619576693b2cb5d295c536294dc50cd4b282986b924a241fb4aa6109a78ec1b6",
+  "sig": "yxoIgbnllePhDSQy9HWChsHfHFJfo2d18Ec3/keO7358N9i2wvuZkPhMooduMDkfLxTZ8x52ndNm5x5/ncGZCg==",
+  "notes": "Plan de energia temporal reversible, ajustes de CPU y USB en planes heredados, mejoras de pruebas y correcciones de auditoria."
 }
