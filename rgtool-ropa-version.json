@@ -1,8 +1,8 @@
 {
-  "version": "2.2.6",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgtool-ropa-v2.2.6/RGTOOL_Ropa_Setup.exe",
-  "sig": "7qpIEOYLMkQNqB2y2b0ApNJqKy085g27ULFsXWI7/0V/00Cxo7FPwndrBUF/UVy6Ge51xmT2KvYSkUNq3dXoDw==",
-  "notes": "Ropa sin congelones con packs grandes, buscador que mira hueco, archivo y grupo, esquinas nuevas, carga de 5 s y arreglos de la revisi\u00F3n",
-  "sha256": "4b573fe7bf020c5c38e8f489fafee7b71ec387e457929ce65f6d84294008bcc6",
-  "sig2": "ftHbu4VFLB1NOZiieuXtjK1ZADcaDHySNrF1cl5iQfTo5s4Wg8qJudhP5ieoVaOxZ4Z77aYHIrqcQbjtbMM9AA=="
+  "version": "2.3.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgtool-ropa-v2.3.0/RGTOOL_Ropa_Setup.exe",
+  "sig": "\u002BRZoju7BAyvyMJg79D8OIO5Evk9UPCZvkSPIDfL1/E1AIEn3SjGM2Qron1y\u002BZ61QOCPOwr4RlRiomQvS4TZ5Cw==",
+  "notes": "Ropa 2.3.0: estabilidad, pruebas de datos externos y apertura de una sola instancia.",
+  "sha256": "183fca21251b3a09c65a954dfc0bbc0bffbd6d0b58641c38f80e92cc34ca8686",
+  "sig2": "LzxDNs/O4qM1QYfswOTuRvd/NZq\u002B7uYxfo2A7Cgf8VfjUSaoIhIasBxQfc57sjAHBJFH/sXsV0XflRFLNh5VDQ=="
 }
