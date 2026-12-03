@@ -1,8 +1,8 @@
 {
-  "version": "2.2.6",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgtool-v2.2.6/RGTOOL_Setup.exe",
-  "sig": "Qy8hnmpzSiampT7bC2lI/QULFAmiAMjyM0IncUUfUsLwgeJzNybWTBOIn/\u002BX9t96XRxwbZxU0T\u002BeqtHL4M0AAA==",
-  "notes": "Filtros que funcionan y releer solo lo tocado en todos los apartados, Carros con el disco entero y cach\u00E9, sin congelones, esquinas nuevas, carga de 5 s y 11 arreglos de la revisi\u00F3n",
-  "sha256": "2e65d82875778505116e7c15f2d74ac55920c9bb6edaf6f8616fa17f6d6b20d8",
-  "sig2": "kH/zHBc\u002BvPIDAu4Nih1Px6h9KvQsi8RaPDZPGLY51qbiaZXgSwmUYgTpH7qagYlaTixhiDxzg/GUng3vpkDjAA=="
+  "version": "2.3.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgtool-v2.3.0/RGTOOL_Setup.exe",
+  "sig": "GA15Z1c3lY9Hu/c5Q8eAL7Cl1l8GJ7LeJRXLXT1L8B4kpKBHB95SqMyHlvH3nbArl4XKySEVNAzU4C/2Ez\u002BsCA==",
+  "notes": "Mejoras de estabilidad, pruebas de recursos externos, apertura de una sola instancia y seguridad de plugins.",
+  "sha256": "4eb9aedf97afab830c239aeb01c3397251fe250b7237ed77511b3e0135ef7e87",
+  "sig2": "seCKEIyMkudj4Gc1Az2Habcd7f8njpbN4q8i6QcAhvIf5rt5NS8xad4KrKmlVhz9PQvYXMzIOhNvwe6nBoUqCQ=="
 }
