@@ -1,8 +1,8 @@
 {
-  "version": "1.0.14",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.14/RGMotion_Setup.exe",
-  "sha256": "024220fc642b43b03859fbd724f9dddf02aae39eaf32a4e673032cd281c88bf5",
-  "size": 63079906,
-  "notes": "El dock ya no deja iconos repetidos al cambiar la resolución de la pantalla.\nSi RG Motion se cierra o el PC se suspende mientras guarda un clip, lo grabado queda guardado o te avisa al volver.\nAbrir RG Motion cuando ya está abierto trae Ajustes al momento, sin la pantalla de carga (la carga sale solo al encenderlo).",
-  "sig": "nRRp7WFw4C90mZmJN4aaKCfQIE/mSWNjKjggUieyYoWRJE30QDf9DwXFjXt1OyhIWveSxT0gJeRU/iVucBikAg=="
+  "version": "1.0.15",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.15/RGMotion_Setup.exe",
+  "sha256": "45342f2f003f7774b23981047c256a4244d0f8ce2ca1a2754ea16e991c1c7fa0",
+  "size": 63097636,
+  "notes": "Conserva el historial de clips al cambiar la resolución o la pantalla completa. Si el clip cruza el cambio, guarda cada tramo en un MP4. Aclara que Pausar RG Motion también detiene los clips.",
+  "sig": "yCm76KE8wMbpzKJEbZvyU0AsNAWBtz+aQIDJ25N07+01/gyqvmH8eY3fxmdHM1jpvGmCquzHH9R+Ku56U22WDw=="
 }
