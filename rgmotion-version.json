@@ -1,8 +1,8 @@
 {
-  "version": "1.0.15",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.15/RGMotion_Setup.exe",
-  "sha256": "45342f2f003f7774b23981047c256a4244d0f8ce2ca1a2754ea16e991c1c7fa0",
-  "size": 63097636,
-  "notes": "Conserva el historial de clips al cambiar la resolución o la pantalla completa. Si el clip cruza el cambio, guarda cada tramo en un MP4. Aclara que Pausar RG Motion también detiene los clips.",
-  "sig": "yCm76KE8wMbpzKJEbZvyU0AsNAWBtz+aQIDJ25N07+01/gyqvmH8eY3fxmdHM1jpvGmCquzHH9R+Ku56U22WDw=="
+  "version": "1.0.16",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.16/RGMotion_Setup.exe",
+  "sha256": "c1465f0ede00b1dfaee87054d3fca002c744275921b24cef536d5543137e6574",
+  "size": 63111702,
+  "notes": "Clips sin Discord con dos salidas de audio cuando la captura por proceso no está disponible. RG Motion elige el método automáticamente; en Ajustes selecciona otra salida y dirige Discord allí. Si Discord usa otra salida, el audio limpio se desactiva y la grabación afectada se descarta. Revisa el primer clip antes de compartirlo: esta ruta aún no se ha probado de extremo a extremo en Windows 10 19045.",
+  "sig": "rUiLxtn4wR1Lm0xihVhveLqwsqBi7XoEt6BANQ7sjpZ9p5DtfLsn2xr0iql29odnyJj/Lr10mLv1z/7HxW4aDA=="
 }
