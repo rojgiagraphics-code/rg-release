@@ -1,8 +1,8 @@
 {
-  "version": "1.0.17",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.17/RGMotion_Setup.exe",
-  "sha256": "07172362b483a7d9f9a71eb6e21d3b31c0282acabf4727d448ab1773fcfeda59",
-  "size": 63110984,
-  "notes": "Historial independiente por tecla de clip; reintento más rápido al cambiar resolución; vigilancia de la salida de Discord reforzada.",
-  "sig": "K95ttMMWlowlmFtWJmpM9X1shwm6SVYp2uHrkFLYLInjUeKAEvbdGaMG++X4prnLSkZMb2RRVfSEuZYSljc2Dg=="
+  "version": "1.0.22",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.22/RGMotion_Setup.exe",
+  "sha256": "f94d5890c5005c6b39143daa34b0e6e42d3243ae6399974a82e32c3d41ba68c8",
+  "size": 113137984,
+  "notes": "Audio Pro integrado en RG Motion, con diseño en plata, ecualizador de 10 bandas, perfiles de juego, filtros de voz y mezclador. En Windows 11, Directo permite enviar el audio de un juego o una aplicación compatible a una fuente local sin incluir Discord de escritorio. Desactiva el audio de escritorio del emisor y prueba antes de transmitir. El chat interno del juego sí se incluye. Se corrigen la detección de salidas de audio y los atajos de clips, incluida la captura en FiveM. Equalizer APO es opcional y no se instala automáticamente.",
+  "sig": "fDz4scNdbbMI2fXGWrq3MvXI7eFZ2aZ9JJj3ZOGIMHTNTU9ddCkJ6tznxvXew6CLrgMniOkFzisvRqeaS0hDBg=="
 }
