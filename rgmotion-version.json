@@ -1,8 +1,8 @@
 {
-  "version": "1.0.22",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.22/RGMotion_Setup.exe",
-  "sha256": "f94d5890c5005c6b39143daa34b0e6e42d3243ae6399974a82e32c3d41ba68c8",
-  "size": 113137984,
-  "notes": "Audio Pro integrado en RG Motion, con diseño en plata, ecualizador de 10 bandas, perfiles de juego, filtros de voz y mezclador. En Windows 11, Directo permite enviar el audio de un juego o una aplicación compatible a una fuente local sin incluir Discord de escritorio. Desactiva el audio de escritorio del emisor y prueba antes de transmitir. El chat interno del juego sí se incluye. Se corrigen la detección de salidas de audio y los atajos de clips, incluida la captura en FiveM. Equalizer APO es opcional y no se instala automáticamente.",
-  "sig": "fDz4scNdbbMI2fXGWrq3MvXI7eFZ2aZ9JJj3ZOGIMHTNTU9ddCkJ6tznxvXew6CLrgMniOkFzisvRqeaS0hDBg=="
+  "version": "1.0.24",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.24/RGMotion_Setup.exe",
+  "sha256": "c8228d4a26f1277d3ae8196026b7f7ce1be10450079a358c449f3b01020e807f",
+  "size": 115132062,
+  "notes": "Audio Pro incluye un mezclador para juego, chat, música y micrófono. En Windows 11 abre Directo, prepara VB-CABLE, reinicia y elige Activar virtual. Puedes nombrar la entrada RG Motion Stream y seleccionarla en TikTok LIVE Studio u OBS. Mantén Discord en tus auriculares, silencia el escritorio y comprueba la mezcla antes de emitir. El chat del juego también se oye. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones. Su instalación es opcional y requiere administrador.",
+  "sig": "cwHi1V38maNWyNvkqwhFMhI5w22pMgAsWZdwZxcS3IdZoeSk0edVEyFtPYfPAmyYYK9zBSLtqKd1jIYqBpN1DQ=="
 }
