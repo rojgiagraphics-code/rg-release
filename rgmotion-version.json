@@ -1,8 +1,8 @@
 {
-  "version": "1.0.24",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.24/RGMotion_Setup.exe",
-  "sha256": "c8228d4a26f1277d3ae8196026b7f7ce1be10450079a358c449f3b01020e807f",
-  "size": 115132062,
-  "notes": "Audio Pro incluye un mezclador para juego, chat, música y micrófono. En Windows 11 abre Directo, prepara VB-CABLE, reinicia y elige Activar virtual. Puedes nombrar la entrada RG Motion Stream y seleccionarla en TikTok LIVE Studio u OBS. Mantén Discord en tus auriculares, silencia el escritorio y comprueba la mezcla antes de emitir. El chat del juego también se oye. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones. Su instalación es opcional y requiere administrador.",
-  "sig": "cwHi1V38maNWyNvkqwhFMhI5w22pMgAsWZdwZxcS3IdZoeSk0edVEyFtPYfPAmyYYK9zBSLtqKd1jIYqBpN1DQ=="
+  "version": "1.0.25",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.25/RGMotion_Setup.exe",
+  "sha256": "080c7166545633bc39560faca7496865fac39e24edb73171c7a13601741b9c2b",
+  "size": 115182452,
+  "notes": "Nuevo diseño con buscador, rendimiento de CPU, GPU, RAM y FPS de captura, modo de bajo consumo, vista previa de animaciones y galería de clips con recorte. Audio Pro añade perfiles por aplicación, medidores y volumen general de la salida virtual. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones.",
+  "sig": "xLvz6Okz/58V/AGdo/jd8botvbhTrlGVXBJjG8RoIDpoZqbdUVd3BUTcf4sI/6V4GLgAjv2rVQuYUELt/t5/Cg=="
 }
