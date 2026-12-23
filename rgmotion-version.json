@@ -1,8 +1,8 @@
 {
-  "version": "1.0.26",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.26/RGMotion_Setup.exe",
-  "sha256": "8eabafd86ffc3e6d28b006842a6ff78dacdffc7be6a9d30343d18203a4deb13d",
-  "size": 115192522,
-  "notes": "General sin barras de rendimiento. Nuevo diseño en plata, vista previa silenciosa de clips, mezclador con silencio por canal y control del directo, perfiles de audio por aplicación y menos actividad de la barra al jugar. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones.",
-  "sig": "VWHMdLLZiG3NB38e80I6+mu6bCYzNeW1GprjJp2YzQfCixmDB8P/AvdzVwsMpNKIyBJ0GjmfYp188crVFNRbAw=="
+  "version": "1.0.27",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.27/RGMotion_Setup.exe",
+  "sha256": "1002c1285bfdea2e7f160f1169c285c7a50fdba032eb47b523c219b56c9843ba",
+  "size": 115204486,
+  "notes": "Menú organizado en Sistema, Escritorio y Estudio. Galería independiente, accesos rápidos al mezclador y al directo, nuevas pestañas y búsqueda que abre el ajuste elegido. Usa Ctrl+1 a Ctrl+4 para cambiar de pestaña en los apartados reorganizados. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones.",
+  "sig": "vCRwUwxz15CV41O2ZNPqUBzXzo9rCbtNylBJWBoENz7xV3dNhEA/hP0XevV+fDmvWYM3RWFi7AbokAeU2wwICA=="
 }
