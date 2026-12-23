@@ -1,8 +1,8 @@
 {
-  "version": "1.0.27",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v1.0.27/RGMotion_Setup.exe",
-  "sha256": "1002c1285bfdea2e7f160f1169c285c7a50fdba032eb47b523c219b56c9843ba",
-  "size": 115204486,
-  "notes": "Menú organizado en Sistema, Escritorio y Estudio. Galería independiente, accesos rápidos al mezclador y al directo, nuevas pestañas y búsqueda que abre el ajuste elegido. Usa Ctrl+1 a Ctrl+4 para cambiar de pestaña en los apartados reorganizados. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones.",
-  "sig": "vCRwUwxz15CV41O2ZNPqUBzXzo9rCbtNylBJWBoENz7xV3dNhEA/hP0XevV+fDmvWYM3RWFi7AbokAeU2wwICA=="
+  "version": "2.0.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.0.0/RGMotion_Setup.exe",
+  "sha256": "fc46360b0053084d461eb5bb510ce1d35a565e53792a5e4df811e18f3a9dbaca",
+  "size": 124434500,
+  "notes": "Nuevo panel Stream con compresor, limitador, puerta de ruido para el micro y medición de la salida virtual. Galería con favoritos y búsqueda. Exportación vertical y comprimida, vista previa de audio, reserva de disco y nombres por aplicación. Perfiles, temas, monitor para dock y barra, diagnóstico y copias de ajustes. Para transmitir sin Discord, selecciona la aplicación, activa la salida virtual y silencia el escritorio en el emisor. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones.",
+  "sig": "np+T/HnaqJbA7QjzwUwBAaeNx7LUDVcyoL67a49H1e8gJnJ+qY8Ie/i1HN2cWDu/syFax9yxZ56kLOZud65qDA=="
 }
