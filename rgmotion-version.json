@@ -1,8 +1,8 @@
 {
-  "version": "2.0.0",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.0.0/RGMotion_Setup.exe",
-  "sha256": "fc46360b0053084d461eb5bb510ce1d35a565e53792a5e4df811e18f3a9dbaca",
-  "size": 124434500,
-  "notes": "Nuevo panel Stream con compresor, limitador, puerta de ruido para el micro y medición de la salida virtual. Galería con favoritos y búsqueda. Exportación vertical y comprimida, vista previa de audio, reserva de disco y nombres por aplicación. Perfiles, temas, monitor para dock y barra, diagnóstico y copias de ajustes. Para transmitir sin Discord, selecciona la aplicación, activa la salida virtual y silencia el escritorio en el emisor. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones.",
-  "sig": "np+T/HnaqJbA7QjzwUwBAaeNx7LUDVcyoL67a49H1e8gJnJ+qY8Ie/i1HN2cWDu/syFax9yxZ56kLOZud65qDA=="
+  "version": "2.0.1",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.0.1/RGMotion_Setup.exe",
+  "sha256": "318afe81bc18fa78d5f4a2da580d781882da8aa19662b1d2a5f5ffa940bcbbef",
+  "size": 124460830,
+  "notes": "Nueva prueba de audio en Stream. Pulsa Probar 8 s para tomar una muestra de la mezcla del enlace local o de la salida virtual. Puedes escucharla, ver el pico y borrarla. La muestra se mantiene en memoria y se borra al salir de Stream. Antes de emitir, comprueba también la grabación en TikTok u OBS y silencia el audio del escritorio para evitar duplicados. Guarda los clips que quieras conservar antes de actualizar. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones.",
+  "sig": "TecR8zYsc6i2HFF1hnDpuFUdXrfYOtdHHrZX+sJigQqRcac5JfeN6h73hOCxMjSaDTH9FYXqZ3iHbjvF8qxcDQ=="
 }
