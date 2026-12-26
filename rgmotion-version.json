@@ -1,8 +1,8 @@
 {
-  "version": "2.0.1",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.0.1/RGMotion_Setup.exe",
-  "sha256": "318afe81bc18fa78d5f4a2da580d781882da8aa19662b1d2a5f5ffa940bcbbef",
-  "size": 124460830,
-  "notes": "Nueva prueba de audio en Stream. Pulsa Probar 8 s para tomar una muestra de la mezcla del enlace local o de la salida virtual. Puedes escucharla, ver el pico y borrarla. La muestra se mantiene en memoria y se borra al salir de Stream. Antes de emitir, comprueba también la grabación en TikTok u OBS y silencia el audio del escritorio para evitar duplicados. Guarda los clips que quieras conservar antes de actualizar. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones.",
-  "sig": "TecR8zYsc6i2HFF1hnDpuFUdXrfYOtdHHrZX+sJigQqRcac5JfeN6h73hOCxMjSaDTH9FYXqZ3iHbjvF8qxcDQ=="
+  "version": "2.1.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.1.0/RGMotion_Setup.exe",
+  "sha256": "f3e27b820681fa4a2ff076bd4551de054c3e88599394c89966f2147e54f16fae",
+  "size": 124537963,
+  "notes": "Mira Pro con perfiles por juego, códigos, halo y contraste. Panel rápido con Alt+M, ecualizador interactivo, estilos y diagnóstico. Clips con papelera, zoom, marca PNG, cámara lenta sin audio y exportación vertical ajustable. Usa la mira solo donde esté permitida. Guarda tus clips antes de instalar. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones.",
+  "sig": "s3FIuk42hVWb2uFeKYGzh45zUHt8qB7yzRcONl5a+sSs55co9lU77J63ABPZ2sQMltijRmDdMdSgSVWEIwvxCQ=="
 }
