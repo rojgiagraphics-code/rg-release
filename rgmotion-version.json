@@ -1,8 +1,8 @@
 {
-  "version": "2.2.0",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.2.0/RGMotion_Setup.exe",
-  "sha256": "9d15e0499f9afccf8335c364aec08763752b4da12d6440ee65dc14f8159f7786",
-  "size": 127590259,
-  "notes": "RG Motion 2.2 estrena Centro de control, perfiles por juego y Mira Pro con 36 diseños. Clips Studio permite explorar carpetas, recortar y arrastrar el MP4 guardado. Stream incorpora prueba privada de 15 segundos y silencio de emergencia. En Windows 10 se corrige el solapamiento de la barra de tareas en los monitores con dock y barra superior de RG Motion.",
-  "sig": "O0UfrlQiuWlW36MQrGWxlUvYrF7ry4LU2ek6K+uFUXE1LfEZ/0s+ydSHX3QfEdjd91usAJvSV3vlafis0/H3Bw=="
+  "version": "2.3.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.3.0/RGMotion_Setup.exe",
+  "sha256": "0f7736aed3c0ab7f3d1a35c7674a55bf265c97930c6f0b0235b0c3a284dfb471",
+  "size": 128750104,
+  "notes": "Periféricos reconoce tus equipos y ofrece 12 opciones de ratón y 8 de teclado. Practica flick y seguimiento, mide el movimiento y personaliza las fotos. Game Hub incorpora tarjetas y niveles de audio. Pantalla Pro añade filtros opcionales por juego en todas las pantallas. Nueva navegación con un único logo.",
+  "sig": "VxroW8YBgc+8IRa3r1oCeV0PrlqscLU/u3zRAnnNhubjquiTG8GogvfFl/TSJGp8GhmBdDo52ESK3ro+s/j4AQ=="
 }
