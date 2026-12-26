@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.1.0/RGMotion_Setup.exe",
-  "sha256": "f3e27b820681fa4a2ff076bd4551de054c3e88599394c89966f2147e54f16fae",
-  "size": 124537963,
-  "notes": "Mira Pro con perfiles por juego, códigos, halo y contraste. Panel rápido con Alt+M, ecualizador interactivo, estilos y diagnóstico. Clips con papelera, zoom, marca PNG, cámara lenta sin audio y exportación vertical ajustable. Usa la mira solo donde esté permitida. Guarda tus clips antes de instalar. VB-CABLE de VB-Audio (www.vb-cable.com) es donationware y agradece las donaciones.",
-  "sig": "s3FIuk42hVWb2uFeKYGzh45zUHt8qB7yzRcONl5a+sSs55co9lU77J63ABPZ2sQMltijRmDdMdSgSVWEIwvxCQ=="
+  "version": "2.2.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.2.0/RGMotion_Setup.exe",
+  "sha256": "9d15e0499f9afccf8335c364aec08763752b4da12d6440ee65dc14f8159f7786",
+  "size": 127590259,
+  "notes": "RG Motion 2.2 estrena Centro de control, perfiles por juego y Mira Pro con 36 diseños. Clips Studio permite explorar carpetas, recortar y arrastrar el MP4 guardado. Stream incorpora prueba privada de 15 segundos y silencio de emergencia. En Windows 10 se corrige el solapamiento de la barra de tareas en los monitores con dock y barra superior de RG Motion.",
+  "sig": "O0UfrlQiuWlW36MQrGWxlUvYrF7ry4LU2ek6K+uFUXE1LfEZ/0s+ydSHX3QfEdjd91usAJvSV3vlafis0/H3Bw=="
 }
