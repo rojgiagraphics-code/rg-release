@@ -1,8 +1,8 @@
 {
-  "version": "2.3.0",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.3.0/RGMotion_Setup.exe",
-  "sha256": "0f7736aed3c0ab7f3d1a35c7674a55bf265c97930c6f0b0235b0c3a284dfb471",
-  "size": 128750104,
-  "notes": "Periféricos reconoce tus equipos y ofrece 12 opciones de ratón y 8 de teclado. Practica flick y seguimiento, mide el movimiento y personaliza las fotos. Game Hub incorpora tarjetas y niveles de audio. Pantalla Pro añade filtros opcionales por juego en todas las pantallas. Nueva navegación con un único logo.",
-  "sig": "VxroW8YBgc+8IRa3r1oCeV0PrlqscLU/u3zRAnnNhubjquiTG8GogvfFl/TSJGp8GhmBdDo52ESK3ro+s/j4AQ=="
+  "version": "2.3.1",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.3.1/RGMotion_Setup.exe",
+  "sha256": "b908a64eaf11b1a7b8a1e6a26dd420f01b8e9a70f50088701b2da30c81bd7057",
+  "size": 130056600,
+  "notes": "Periféricos muestra solo los dispositivos detectados en tu PC. Si hay uno, abre su ficha sin repetirla. El catálogo USB ayuda a identificar modelos de distintas marcas. RG Motion busca imágenes locales en Windows y Logitech G HUB. Puedes permitir imágenes en línea de Razer para modelos compatibles. Las ilustraciones se indican como referencia.",
+  "sig": "KLWZTw88xYpOsqzICfPhBAQVZJq49ART+WBs2kRmi4vyJGn+bSMIJwEjmixZzDOoc6Xvi5M90ilrq8YLBjw9DA=="
 }
