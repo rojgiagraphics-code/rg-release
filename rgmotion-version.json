@@ -1,8 +1,8 @@
 {
-  "version": "2.3.1",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.3.1/RGMotion_Setup.exe",
-  "sha256": "b908a64eaf11b1a7b8a1e6a26dd420f01b8e9a70f50088701b2da30c81bd7057",
-  "size": 130056600,
-  "notes": "Periféricos muestra solo los dispositivos detectados en tu PC. Si hay uno, abre su ficha sin repetirla. El catálogo USB ayuda a identificar modelos de distintas marcas. RG Motion busca imágenes locales en Windows y Logitech G HUB. Puedes permitir imágenes en línea de Razer para modelos compatibles. Las ilustraciones se indican como referencia.",
-  "sig": "KLWZTw88xYpOsqzICfPhBAQVZJq49ART+WBs2kRmi4vyJGn+bSMIJwEjmixZzDOoc6Xvi5M90ilrq8YLBjw9DA=="
+  "version": "2.3.2",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.3.2/RGMotion_Setup.exe",
+  "sha256": "61a107e44ff0232525d609bd3da2e1bb4d6abdc3f88a72fdb7c46efeda5350cd",
+  "size": 130098048,
+  "notes": "Periféricos busca automáticamente fotos de los modelos reconocidos al abrir el panel. Se añaden 853 referencias de 17 marcas a las de Razer, Windows y Logitech G HUB. Se conservan las imágenes personales. El color o la distribución pueden variar. Si el modelo no se confirma se indica la referencia. Las imágenes en línea están activadas por defecto y se pueden desactivar en Privacidad. El servidor de la foto recibe la IP y la solicitud de imagen, sin número de serie.",
+  "sig": "Fq8xJMuwi49/NgMUXjivUjWdDzKyIthmw2E9T59WBdLdV9rEOgWgHEXBLjHVD/jReb1rjIkE1rxznqRWxb4ABQ=="
 }
