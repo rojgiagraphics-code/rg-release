@@ -1,8 +1,8 @@
 {
-  "version": "2.4.0",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.4.0/RGMotion_Setup.exe",
-  "sha256": "f5c98a6676bc5464f101daa9e2dec6627b2acf63be65ee4b1bb2d378346cdfb9",
-  "size": 130155305,
-  "notes": "RG Motion 2.4 organiza Inicio, Game Hub y Ajustes. En Periféricos puedes medir la frecuencia del ratón, estimar los DPI y comparar muestras. Añade perfiles temporales por juego, restauración de ajustes y control opcional de la suspensión USB del plan de energía. Audio Pro abre el mezclador con Discord privado y música desplegable. Clips Studio separa vídeos y biblioteca. Guarda tus clips antes de actualizar porque se reiniciará el historial temporal.",
-  "sig": "8VrjzIVCmbvzIbioziRSgHluJgIohd21KhH03gOcYTQz9+cIVY/l4gtn1L2kpzp0yG9DiVloi0gGYtM1+2lFDg=="
+  "version": "2.5.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.5.0/RGMotion_Setup.exe",
+  "sha256": "d0a8be4395cda9bbe2963acb0a537edae0a0ab8e73e6cea794782a96e62bdb10",
+  "size": 132909494,
+  "notes": "RG Motion 2.5 añade pruebas de clics, teclas simultáneas y estabilidad del ratón. Game Hub mide consumo y tiempos de presentación en juegos DXGI compatibles con permiso de trazas, o analiza CSV de PresentMon. El grabador avisa de descartes, problemas de audio y falta de espacio. Stream revisa el cable virtual. Verifica también las fuentes de tu emisor. Guarda los clips antes de actualizar porque se reinicia el historial temporal.",
+  "sig": "cg014NSTtNnWOcwuTaoDRm1t5JIPGAbFrimDn9c3W6MmSsJY7SwQhChOLF0IN5RxrWSJ4Zy+HLCt0avUvQSxDA=="
 }
