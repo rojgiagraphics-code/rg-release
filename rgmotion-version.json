@@ -1,8 +1,8 @@
 {
-  "version": "2.7.0",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.7.0/RGMotion_Setup.exe",
-  "sha256": "c4186ffa2d74a37d9af226b2393a9b7ef321d43c0ca8b1f40d604e470a4f7a16",
-  "size": 132950753,
-  "notes": "RG Motion 2.7.0 renueva el diseño en grafito y plata. Pliega el menú con Ctrl+B y busca con Ctrl+K. Inicio, Game Hub, Periféricos y Mira Pro aprovechan mejor el espacio. Audio Pro separa los controles de Escucha y Directo e incorpora perfiles opcionales de FiveM con respaldo y restauración. Clips Studio amplía las miniaturas y la línea de tiempo. Guarda tus clips antes de actualizar. Al reiniciar el motor se pierde el historial temporal.",
-  "sig": "QZxwM3gp6PeXdbviR4RnNcalnw+KEU83mBh3XTwSVCxnNYdYEou7xnCMmaOa7BeIIWDp1IBnuXVPoTxVWkzQBA=="
+  "version": "2.7.1",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.7.1/RGMotion_Setup.exe",
+  "sha256": "8bb34fc4214ecc91c121c5e744c37067ccc63a2abdc0d863915d51c103bce02e",
+  "size": 132961425,
+  "notes": "RG Motion 2.7.1 incorpora «Detener e instalar» para las próximas actualizaciones. Si el motor detecta un juego o una captura, espera a que terminen. Tras verificar la descarga, pide permiso para detener Stream y avisa si hay clips temporales. «Ahora no» conserva el audio. Para instalar esta versión desde una anterior, guarda tus clips y, si te lo pide, usa Audio Pro > Directo > Detener.",
+  "sig": "Ol2u8ja9AFmuZbEZbfdrezwf7KIyrwq1vnC5456ht7Of5bIJ5b8USD4DUG67xq1djKg4Q0xpo+pD5mkMiUfyAA=="
 }
