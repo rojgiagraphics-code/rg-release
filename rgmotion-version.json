@@ -1,8 +1,8 @@
 {
-  "version": "2.3.2",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.3.2/RGMotion_Setup.exe",
-  "sha256": "61a107e44ff0232525d609bd3da2e1bb4d6abdc3f88a72fdb7c46efeda5350cd",
-  "size": 130098048,
-  "notes": "Periféricos busca automáticamente fotos de los modelos reconocidos al abrir el panel. Se añaden 853 referencias de 17 marcas a las de Razer, Windows y Logitech G HUB. Se conservan las imágenes personales. El color o la distribución pueden variar. Si el modelo no se confirma se indica la referencia. Las imágenes en línea están activadas por defecto y se pueden desactivar en Privacidad. El servidor de la foto recibe la IP y la solicitud de imagen, sin número de serie.",
-  "sig": "Fq8xJMuwi49/NgMUXjivUjWdDzKyIthmw2E9T59WBdLdV9rEOgWgHEXBLjHVD/jReb1rjIkE1rxznqRWxb4ABQ=="
+  "version": "2.4.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.4.0/RGMotion_Setup.exe",
+  "sha256": "f5c98a6676bc5464f101daa9e2dec6627b2acf63be65ee4b1bb2d378346cdfb9",
+  "size": 130155305,
+  "notes": "RG Motion 2.4 organiza Inicio, Game Hub y Ajustes. En Periféricos puedes medir la frecuencia del ratón, estimar los DPI y comparar muestras. Añade perfiles temporales por juego, restauración de ajustes y control opcional de la suspensión USB del plan de energía. Audio Pro abre el mezclador con Discord privado y música desplegable. Clips Studio separa vídeos y biblioteca. Guarda tus clips antes de actualizar porque se reiniciará el historial temporal.",
+  "sig": "8VrjzIVCmbvzIbioziRSgHluJgIohd21KhH03gOcYTQz9+cIVY/l4gtn1L2kpzp0yG9DiVloi0gGYtM1+2lFDg=="
 }
