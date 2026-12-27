@@ -1,8 +1,8 @@
 {
-  "version": "2.5.0",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.5.0/RGMotion_Setup.exe",
-  "sha256": "d0a8be4395cda9bbe2963acb0a537edae0a0ab8e73e6cea794782a96e62bdb10",
-  "size": 132909494,
-  "notes": "RG Motion 2.5 añade pruebas de clics, teclas simultáneas y estabilidad del ratón. Game Hub mide consumo y tiempos de presentación en juegos DXGI compatibles con permiso de trazas, o analiza CSV de PresentMon. El grabador avisa de descartes, problemas de audio y falta de espacio. Stream revisa el cable virtual. Verifica también las fuentes de tu emisor. Guarda los clips antes de actualizar porque se reinicia el historial temporal.",
-  "sig": "cg014NSTtNnWOcwuTaoDRm1t5JIPGAbFrimDn9c3W6MmSsJY7SwQhChOLF0IN5RxrWSJ4Zy+HLCt0avUvQSxDA=="
+  "version": "2.5.1",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.5.1/RGMotion_Setup.exe",
+  "sha256": "5409074056acde2633d61c26d7804dcae987748d43d883f8a0b9e1fa2e6fc9c0",
+  "size": 132919395,
+  "notes": "Game Hub abre FPS en vivo sin archivos. Medir juego cuenta presentaciones DXGI y Direct3D 9 y puede pedir permiso de Windows para un auxiliar temporal. Medir ventana usa la cadencia recibida de Windows sin permisos de administrador. Puede diferir de los FPS del juego. El contador opcional aparece sobre la ventana activa. Guarda los clips antes de actualizar porque se reinicia el historial temporal.",
+  "sig": "QIdd9a4asUki6autSlC9XmSLYBusWPeXhjrJDLB594q6eURBNS9jmbi+gPJjYzPc2kbVx3+5I1kWhYUCwv4UAg=="
 }
