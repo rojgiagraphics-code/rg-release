@@ -1,8 +1,8 @@
 {
-  "version": "2.5.1",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.5.1/RGMotion_Setup.exe",
-  "sha256": "5409074056acde2633d61c26d7804dcae987748d43d883f8a0b9e1fa2e6fc9c0",
-  "size": 132919395,
-  "notes": "Game Hub abre FPS en vivo sin archivos. Medir juego cuenta presentaciones DXGI y Direct3D 9 y puede pedir permiso de Windows para un auxiliar temporal. Medir ventana usa la cadencia recibida de Windows sin permisos de administrador. Puede diferir de los FPS del juego. El contador opcional aparece sobre la ventana activa. Guarda los clips antes de actualizar porque se reinicia el historial temporal.",
-  "sig": "QIdd9a4asUki6autSlC9XmSLYBusWPeXhjrJDLB594q6eURBNS9jmbi+gPJjYzPc2kbVx3+5I1kWhYUCwv4UAg=="
+  "version": "2.7.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.7.0/RGMotion_Setup.exe",
+  "sha256": "c4186ffa2d74a37d9af226b2393a9b7ef321d43c0ca8b1f40d604e470a4f7a16",
+  "size": 132950753,
+  "notes": "RG Motion 2.7.0 renueva el diseño en grafito y plata. Pliega el menú con Ctrl+B y busca con Ctrl+K. Inicio, Game Hub, Periféricos y Mira Pro aprovechan mejor el espacio. Audio Pro separa los controles de Escucha y Directo e incorpora perfiles opcionales de FiveM con respaldo y restauración. Clips Studio amplía las miniaturas y la línea de tiempo. Guarda tus clips antes de actualizar. Al reiniciar el motor se pierde el historial temporal.",
+  "sig": "QZxwM3gp6PeXdbviR4RnNcalnw+KEU83mBh3XTwSVCxnNYdYEou7xnCMmaOa7BeIIWDp1IBnuXVPoTxVWkzQBA=="
 }
