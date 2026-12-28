@@ -1,8 +1,8 @@
 {
-  "version": "2.7.1",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.7.1/RGMotion_Setup.exe",
-  "sha256": "8bb34fc4214ecc91c121c5e744c37067ccc63a2abdc0d863915d51c103bce02e",
-  "size": 132961425,
-  "notes": "RG Motion 2.7.1 incorpora «Detener e instalar» para las próximas actualizaciones. Si el motor detecta un juego o una captura, espera a que terminen. Tras verificar la descarga, pide permiso para detener Stream y avisa si hay clips temporales. «Ahora no» conserva el audio. Para instalar esta versión desde una anterior, guarda tus clips y, si te lo pide, usa Audio Pro > Directo > Detener.",
-  "sig": "Ol2u8ja9AFmuZbEZbfdrezwf7KIyrwq1vnC5456ht7Of5bIJ5b8USD4DUG67xq1djKg4Q0xpo+pD5mkMiUfyAA=="
+  "version": "2.7.2",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.7.2/RGMotion_Setup.exe",
+  "sha256": "76a1f18084659b4123b995b6015bb54a6c62f1f0d84ac441e184223dc056522a",
+  "size": 132936205,
+  "notes": "RG Motion 2.7.2 corrige la lectura de los ajustes de color y la búsqueda automática de actualizaciones. El motor y el panel de Ajustes ahora usan las mismas dependencias. Guarda los clips que necesites antes de instalar. El historial temporal se reiniciará.",
+  "sig": "k/xhK2Va/U1Ce9nDldnw/5vA0UqdlXcGhmKhAHiPvMxVDKHoYxefp6jIb1MjzXK47EadtK+RTL7U0oFHbatgAg=="
 }
