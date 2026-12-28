@@ -1,8 +1,8 @@
 {
-  "version": "2.7.2",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.7.2/RGMotion_Setup.exe",
-  "sha256": "76a1f18084659b4123b995b6015bb54a6c62f1f0d84ac441e184223dc056522a",
-  "size": 132936205,
-  "notes": "RG Motion 2.7.2 corrige la lectura de los ajustes de color y la búsqueda automática de actualizaciones. El motor y el panel de Ajustes ahora usan las mismas dependencias. Guarda los clips que necesites antes de instalar. El historial temporal se reiniciará.",
-  "sig": "k/xhK2Va/U1Ce9nDldnw/5vA0UqdlXcGhmKhAHiPvMxVDKHoYxefp6jIb1MjzXK47EadtK+RTL7U0oFHbatgAg=="
+  "version": "2.8.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.8.0/RGMotion_Setup.exe",
+  "sha256": "f7acdec3483aae7dab1764f5631946db8859e9e860263ccdcba5b1b070d36f7f",
+  "size": 132944208,
+  "notes": "Audio Pro incorpora diez controles para FiveM. Viento, lluvia, truenos, fauna, agua y fuego se ajustan por separado. Solo pasos y armas reduce el fondo y los efectos de escenas. El panel comprueba la mezcla y avisa si FiveM restablece el original. Con el juego cerrado, vuelve a aplicar tu perfil en Audio Pro > FiveM. Úsalo solo donde esté permitido. Los sonidos propios del servidor pueden seguir oyéndose. Guarda tus clips antes de actualizar.",
+  "sig": "sui2uNb7XdSLdW73PzIuuXZY+MOOKF9GcBtUhMPv64mEeIPKiasLo0LPUs8Ncu65vUH5pEj4cndgpDOBAOBCBw=="
 }
