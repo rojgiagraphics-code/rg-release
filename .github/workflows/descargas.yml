@@ -28,11 +28,11 @@ jobs:
           import base64, json, re, subprocess
 
           def api(path, data=None):
-              args = ["gh", "api", "repos/{owner}/{repo}/" + path]
+              args = ["gh", "api", "repos/rojgiagraphics-code/rg-release/" + path]
               if data is not None:
                   args += ["--method", "PUT", "--input", "-"]
               res = subprocess.run(args, input=None if data is None else json.dumps(data),
-                                   text=True, capture_output=True, check=True)
+                                   text=True, stdout=subprocess.PIPE, check=True)
               return json.loads(res.stdout)
 
           products = {
@@ -74,6 +74,6 @@ jobs:
           if existing:
               if base64.b64decode(api("contents/" + filename + "?ref=main")["content"]) == content:
                   print("Catálogo vigente")
-                  quit()
+                  raise SystemExit(0)
               payload["sha"] = existing["sha"]
           api("contents/" + filename, payload)
