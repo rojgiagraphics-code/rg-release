@@ -1,8 +1,8 @@
 {
-  "version": "2.8.0",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.8.0/RGMotion_Setup.exe",
-  "sha256": "f7acdec3483aae7dab1764f5631946db8859e9e860263ccdcba5b1b070d36f7f",
-  "size": 132944208,
-  "notes": "Audio Pro incorpora diez controles para FiveM. Viento, lluvia, truenos, fauna, agua y fuego se ajustan por separado. Solo pasos y armas reduce el fondo y los efectos de escenas. El panel comprueba la mezcla y avisa si FiveM restablece el original. Con el juego cerrado, vuelve a aplicar tu perfil en Audio Pro > FiveM. Úsalo solo donde esté permitido. Los sonidos propios del servidor pueden seguir oyéndose. Guarda tus clips antes de actualizar.",
-  "sig": "sui2uNb7XdSLdW73PzIuuXZY+MOOKF9GcBtUhMPv64mEeIPKiasLo0LPUs8Ncu65vUH5pEj4cndgpDOBAOBCBw=="
+  "version": "2.8.5",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.8.5/RGMotion_Setup.exe",
+  "sha256": "f1493e4bf0a3ec0f3421f36effc77fffd5e2f180e861663cfbf4a6c2e0beb144",
+  "size": 132968131,
+  "notes": "Mejora la navegación en Ajustes, Temas, Privacidad y Panel rápido. Clips Studio reutiliza miniaturas. Game Hub busca ventanas en segundo plano. Periféricos actualiza la batería sin perder la selección. Audio Pro abre más rápido y evita consultas repetidas de los nombres de dispositivos. Muestra en vivo el volumen de las sesiones de FiveM en Windows y su pico de señal. Compara el nivel aplicado en el archivo con tu selección. Permite ajustar por separado Pasos y Balas en FiveM del 0 al 100 %. Los perfiles anteriores conservan ambos al nivel original. Aplica los cambios con el juego cerrado en servidores que permitan ajustes de audio. Mira Pro amplía los tamaños, el ajuste del contorno y el zoom de la vista previa. Guarda los clips antes de actualizar.",
+  "sig": "4neAD2TiGw75Gey26QQj61m/V6ZKwHQFvDHEoIjbj+uj+hXdld0IZ8pxV1Sy9B+ZbnqcQxVU908j0rQ9Q5MBBQ=="
 }
