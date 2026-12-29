@@ -1,0 +1,79 @@
+name: Catálogo de descargas
+on:
+  release:
+    types: [published, edited, released]
+  push:
+    branches: [main]
+    paths: ['*version.json', '.github/workflows/descargas.yml']
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: catalogo-descargas
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verificar publicaciones estables y actualizar el índice público
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import base64, json, re, subprocess
+
+          def api(path, data=None):
+              args = ["gh", "api", "repos/{owner}/{repo}/" + path]
+              if data is not None:
+                  args += ["--method", "PUT", "--input", "-"]
+              res = subprocess.run(args, input=None if data is None else json.dumps(data),
+                                   text=True, capture_output=True, check=True)
+              return json.loads(res.stdout)
+
+          products = {
+              "rgos-v": "RG-OS.exe", "v": "RGOptimizer_Setup.exe",
+              "rgtool-v": "RGTOOL_Setup.exe", "rgtool-ropa-v": "RGTOOL_Ropa_Setup.exe",
+              "rgmotion-v": "RGMotion_Setup.exe", "rgblender-v": "RGBlender_Setup.exe"
+          }
+          latest = {}
+          for page in range(1, 51):
+              releases = api(f"releases?per_page=100&page={page}")
+              for release in releases:
+                  tag = release["tag_name"]
+                  if release["draft"] or release["prerelease"]:
+                      continue
+                  for prefix, name in products.items():
+                      if not re.fullmatch(prefix + r"[0-9]+(?:\.[0-9]+){1,3}", tag):
+                          continue
+                      version = tuple(map(int, tag[len(prefix):].split(".")))
+                      if version <= latest.get(prefix, ((),))[0]:
+                          continue
+                      url = f"https://github.com/rojgiagraphics-code/rg-release/releases/download/{tag}/{name}"
+                      for a in release["assets"]:
+                          if (a["state"] == "uploaded" and a["size"] > 0 and a["name"] == name
+                                  and a["browser_download_url"] == url):
+                              asset = {k: a[k] for k in ("name", "state", "size", "browser_download_url")}
+                              latest[prefix] = (version, dict(tag_name=tag, draft=False,
+                                                            prerelease=False, assets=[asset]))
+              if len(releases) < 100:
+                  break
+          if latest.keys() != products.keys():
+              raise RuntimeError("Índice incompleto, se conserva el anterior")
+          entries = [latest[k][1] for k in products]
+          print([e["tag_name"] for e in entries])
+          content = (json.dumps(entries, indent=2) + "\n").encode()
+          filename = "descargas.json"
+          existing = next((f for f in api("contents?ref=main") if f["name"] == filename), None)
+          payload = dict(message="Sincronizar instaladores estables", branch="main",
+                         content=base64.b64encode(content).decode())
+          if existing:
+              if base64.b64decode(api("contents/" + filename + "?ref=main")["content"]) == content:
+                  print("Catálogo vigente")
+                  quit()
+              payload["sha"] = existing["sha"]
+          api("contents/" + filename, payload)
