@@ -1,0 +1,80 @@
+[
+  {
+    "tag_name": "rgos-v1.4.1",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "RG-OS.exe",
+        "state": "uploaded",
+        "size": 103436800,
+        "browser_download_url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgos-v1.4.1/RG-OS.exe"
+      }
+    ]
+  },
+  {
+    "tag_name": "v10.9",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "RGOptimizer_Setup.exe",
+        "state": "uploaded",
+        "size": 72254842,
+        "browser_download_url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/v10.9/RGOptimizer_Setup.exe"
+      }
+    ]
+  },
+  {
+    "tag_name": "rgtool-v2.3.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "RGTOOL_Setup.exe",
+        "state": "uploaded",
+        "size": 163830998,
+        "browser_download_url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgtool-v2.3.0/RGTOOL_Setup.exe"
+      }
+    ]
+  },
+  {
+    "tag_name": "rgtool-ropa-v2.3.0",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "RGTOOL_Ropa_Setup.exe",
+        "state": "uploaded",
+        "size": 121688829,
+        "browser_download_url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgtool-ropa-v2.3.0/RGTOOL_Ropa_Setup.exe"
+      }
+    ]
+  },
+  {
+    "tag_name": "rgmotion-v2.8.5",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "RGMotion_Setup.exe",
+        "state": "uploaded",
+        "size": 132968131,
+        "browser_download_url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.8.5/RGMotion_Setup.exe"
+      }
+    ]
+  },
+  {
+    "tag_name": "rgblender-v1.4",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "RGBlender_Setup.exe",
+        "state": "uploaded",
+        "size": 11577472,
+        "browser_download_url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgblender-v1.4/RGBlender_Setup.exe"
+      }
+    ]
+  }
+]
