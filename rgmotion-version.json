@@ -1,8 +1,8 @@
 {
-  "version": "2.8.5",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.8.5/RGMotion_Setup.exe",
-  "sha256": "f1493e4bf0a3ec0f3421f36effc77fffd5e2f180e861663cfbf4a6c2e0beb144",
-  "size": 132968131,
-  "notes": "Mejora la navegación en Ajustes, Temas, Privacidad y Panel rápido. Clips Studio reutiliza miniaturas. Game Hub busca ventanas en segundo plano. Periféricos actualiza la batería sin perder la selección. Audio Pro abre más rápido y evita consultas repetidas de los nombres de dispositivos. Muestra en vivo el volumen de las sesiones de FiveM en Windows y su pico de señal. Compara el nivel aplicado en el archivo con tu selección. Permite ajustar por separado Pasos y Balas en FiveM del 0 al 100 %. Los perfiles anteriores conservan ambos al nivel original. Aplica los cambios con el juego cerrado en servidores que permitan ajustes de audio. Mira Pro amplía los tamaños, el ajuste del contorno y el zoom de la vista previa. Guarda los clips antes de actualizar.",
-  "sig": "4neAD2TiGw75Gey26QQj61m/V6ZKwHQFvDHEoIjbj+uj+hXdld0IZ8pxV1Sy9B+ZbnqcQxVU908j0rQ9Q5MBBQ=="
+  "version": "2.9.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.9.0/RGMotion_Setup.exe",
+  "sha256": "07defbb002ae3564b5cbcdfd6539a145c737ca5afa5529518ff92f1e1e05b94f",
+  "size": 133157888,
+  "notes": "RG Motion 2.9.0 adopta el diseño de RG Optimizer. El tema Grafito incluye cuatro fondos por sección, menú flotante y tarjetas translúcidas. Audio Pro, Mira Pro, Clips Studio y el panel rápido comparten la nueva estética. En Temas puedes elegir Carbono o Acero para usar un fondo liso. Conservamos tus ajustes. Guarda tus clips antes de actualizar porque el motor se reinicia y se pierde el historial temporal.",
+  "sig": "pdSYeffPZLl/GbOd3xipZkZs6F5MnMMBBzQ5KtE5P5JW1SB+gAbUT5yn8vpX6NtqPN58jybrSAcTVFtxnjjHCA=="
 }
