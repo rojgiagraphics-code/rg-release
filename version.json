@@ -1,7 +1,7 @@
 {
-  "version": "10.9",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/v10.9/RGOptimizer_Setup.exe",
-  "sha256": "619576693b2cb5d295c536294dc50cd4b282986b924a241fb4aa6109a78ec1b6",
-  "sig": "yxoIgbnllePhDSQy9HWChsHfHFJfo2d18Ec3/keO7358N9i2wvuZkPhMooduMDkfLxTZ8x52ndNm5x5/ncGZCg==",
-  "notes": "Plan de energia temporal reversible, ajustes de CPU y USB en planes heredados, mejoras de pruebas y correcciones de auditoria."
+  "version": "10.10",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/v10.10/RGOptimizer_Setup.exe",
+  "sha256": "3ddf88e5fc9685f019c379130b90484680cb1fb18881ee395b03a274fc7540b3",
+  "sig": "fGCohlExn+Pr+psHGFUOfbCuHvgEpyfH0Sox/MUvVmSutq63+L2a8O60QYHt0lsbAafJC4t1/oiVGCtYHjsJCA==",
+  "notes": "Mouse y Aim pasa a RG Motion 3.0, en Gaming › Aim Pro. RG Optimizer conserva las funciones de optimización de Windows y el diagnóstico USB. Ya no carga curvas del ratón al iniciarse. Tus perfiles e historial se conservan para que Motion pueda importarlos. La revisión de los ajustes de red agrupa las consultas para reducir la espera."
 }
