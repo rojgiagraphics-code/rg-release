@@ -1,8 +1,8 @@
 {
-  "version": "3.0.0",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v3.0.0/RGMotion_Setup.exe",
-  "sha256": "c73648e336427d31e0f5643831ddcd325c52ff4fecad12a81719f4ac16be90f4",
-  "size": 135004362,
-  "notes": "RG Motion 3.0 incorpora Aim Pro en Gaming. Mide la frecuencia del ratón, revisa la conexión USB, calibra la sensibilidad por juego y practica cinco ejercicios con Mira Pro. F8 permite guardar un clip si hay historial activo. Al abrir Aim Pro se copian los perfiles y el historial compatibles de RG Optimizer y se conservan los originales. Instalar RG Accel es opcional y requiere permiso de administrador y reiniciar Windows. Guarda tus clips y cierra el juego antes de actualizar. Al reiniciar el motor se vacía el historial temporal.",
-  "sig": "svks2AegYUK7OqXipKOMI6YzsefSvrSf/xUT9lzoxn00LdlGC5gq25mXBINEBR0208jwJXyAdj7TWhxXe7VfCw=="
+  "version": "3.0.1",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v3.0.1/RGMotion_Setup.exe",
+  "sha256": "5a2a1488b20073620b853de3096ad03de50940e2bf73357a2befaf5591ede3ed",
+  "size": 135021210,
+  "notes": "Game Hub incorpora macros de teclado. Configura la secuencia y el intervalo para repetirla mientras mantienes pulsada la tecla de activación.",
+  "sig": "tTPkeOGK4GRK2JN5gQAWMH1yZ/84BAtm8w3I2TU0TAkgFBEc4d9yAWpa4manzsUfz+3g3iwz8DXo12IMojwPBg=="
 }
