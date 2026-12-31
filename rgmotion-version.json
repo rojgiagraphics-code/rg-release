@@ -1,8 +1,8 @@
 {
-  "version": "3.0.1",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v3.0.1/RGMotion_Setup.exe",
-  "sha256": "5a2a1488b20073620b853de3096ad03de50940e2bf73357a2befaf5591ede3ed",
-  "size": 135021210,
-  "notes": "Game Hub incorpora macros de teclado. Configura la secuencia y el intervalo para repetirla mientras mantienes pulsada la tecla de activación.",
-  "sig": "tTPkeOGK4GRK2JN5gQAWMH1yZ/84BAtm8w3I2TU0TAkgFBEc4d9yAWpa4manzsUfz+3g3iwz8DXo12IMojwPBg=="
+  "version": "3.1.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v3.1.0/RGMotion_Setup.exe",
+  "sha256": "9251c4b966768615d6212c93f5660293dc8b704e137d5b789fc178f4e9f6c890",
+  "size": 135053032,
+  "notes": "Macro Pro permite grabar y ordenar pulsaciones, clics y pausas, elegir entre cuatro modos de repetición y guardar perfiles por juego. Esc detiene la macro.",
+  "sig": "rM7K8wRoaOGaVg1lb8mgHZOKKEU58KdBlxqLbFFiQs8uVLMl99Fr+g7ptuyCu7ZEpaXBY/zO2IOSVkqc/4PvAg=="
 }
