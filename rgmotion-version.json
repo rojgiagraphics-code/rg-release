@@ -1,8 +1,8 @@
 {
-  "version": "2.9.0",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v2.9.0/RGMotion_Setup.exe",
-  "sha256": "07defbb002ae3564b5cbcdfd6539a145c737ca5afa5529518ff92f1e1e05b94f",
-  "size": 133157888,
-  "notes": "RG Motion 2.9.0 adopta el diseño de RG Optimizer. El tema Grafito incluye cuatro fondos por sección, menú flotante y tarjetas translúcidas. Audio Pro, Mira Pro, Clips Studio y el panel rápido comparten la nueva estética. En Temas puedes elegir Carbono o Acero para usar un fondo liso. Conservamos tus ajustes. Guarda tus clips antes de actualizar porque el motor se reinicia y se pierde el historial temporal.",
-  "sig": "pdSYeffPZLl/GbOd3xipZkZs6F5MnMMBBzQ5KtE5P5JW1SB+gAbUT5yn8vpX6NtqPN58jybrSAcTVFtxnjjHCA=="
+  "version": "3.0.0",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v3.0.0/RGMotion_Setup.exe",
+  "sha256": "c73648e336427d31e0f5643831ddcd325c52ff4fecad12a81719f4ac16be90f4",
+  "size": 135004362,
+  "notes": "RG Motion 3.0 incorpora Aim Pro en Gaming. Mide la frecuencia del ratón, revisa la conexión USB, calibra la sensibilidad por juego y practica cinco ejercicios con Mira Pro. F8 permite guardar un clip si hay historial activo. Al abrir Aim Pro se copian los perfiles y el historial compatibles de RG Optimizer y se conservan los originales. Instalar RG Accel es opcional y requiere permiso de administrador y reiniciar Windows. Guarda tus clips y cierra el juego antes de actualizar. Al reiniciar el motor se vacía el historial temporal.",
+  "sig": "svks2AegYUK7OqXipKOMI6YzsefSvrSf/xUT9lzoxn00LdlGC5gq25mXBINEBR0208jwJXyAdj7TWhxXe7VfCw=="
 }
