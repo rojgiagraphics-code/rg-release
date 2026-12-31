@@ -1,8 +1,8 @@
 {
-  "version": "3.1.0",
-  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v3.1.0/RGMotion_Setup.exe",
-  "sha256": "9251c4b966768615d6212c93f5660293dc8b704e137d5b789fc178f4e9f6c890",
-  "size": 135053032,
-  "notes": "Macro Pro permite grabar y ordenar pulsaciones, clics y pausas, elegir entre cuatro modos de repetición y guardar perfiles por juego. Esc detiene la macro.",
-  "sig": "rM7K8wRoaOGaVg1lb8mgHZOKKEU58KdBlxqLbFFiQs8uVLMl99Fr+g7ptuyCu7ZEpaXBY/zO2IOSVkqc/4PvAg=="
+  "version": "4.0.1",
+  "url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v4.0.1/RGMotion_Setup.exe",
+  "sha256": "721b9ae4c0b53680895b47759bd1debbb824be04e4de4d2947bb0ce831ffa3e0",
+  "size": 135154210,
+  "notes": "Nueva navegación por secciones, asignación directa de teclas y secuencias configurables. En Macros rápidas, mantén Ctrl izquierdo 260 ms para iniciar el movimiento. Se mejora el equilibrio de A y D cuando hay retrasos.",
+  "sig": "DNUZsjDqJ7efq0QfUXLu+ijUXmso1bvzRh8UiAZFAZYKbdUi+rm1CxE0T+0qvUK8JbkIfSMnxRjYPMDsg5M/DQ=="
 }
