@@ -52,15 +52,15 @@
     ]
   },
   {
-    "tag_name": "rgmotion-v4.0.1",
+    "tag_name": "rgmotion-v4.0.2",
     "draft": false,
     "prerelease": false,
     "assets": [
       {
         "name": "RGMotion_Setup.exe",
         "state": "uploaded",
-        "size": 135154210,
-        "browser_download_url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v4.0.1/RGMotion_Setup.exe"
+        "size": 135170919,
+        "browser_download_url": "https://github.com/rojgiagraphics-code/rg-release/releases/download/rgmotion-v4.0.2/RGMotion_Setup.exe"
       }
     ]
   },
